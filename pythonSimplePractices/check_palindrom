@@ -1,0 +1,14 @@
+n=int(input("enter a number:"))
+temp=n
+reverse=0
+while n>0:
+    last_digit=n%10
+    reverse=(reverse*10)+last_digit
+    n=n//10
+print(reverse)
+
+if reverse==temp:
+    print(f"{temp} is palindro")
+
+else:
+    print("not palindrom")    
